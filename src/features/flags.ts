@@ -1,0 +1,25 @@
+export enum FeatureFlag {
+    TRANSCRIPTION = "transcription",
+    IMAGE_GENERATION = "image-generation",
+    ANALYSE_VIDEO = "video-analysis",
+    TITLE_GENERATIONS = "tittle-generations",
+    SCRIPT_GENERATION = "script-generation",
+  }
+  
+  export const featureFlagEvents: Record<FeatureFlag, { event: string }> = {
+    [FeatureFlag.TRANSCRIPTION]: {
+      event: "transcribe",
+    },
+    [FeatureFlag.IMAGE_GENERATION]: {
+      event: "generate-image",
+    },
+    [FeatureFlag.ANALYSE_VIDEO]: {
+      event: "analyse-video",
+    },
+    [FeatureFlag.TITLE_GENERATIONS]: {
+      event: "generate-tittle",
+    },
+    [FeatureFlag.SCRIPT_GENERATION]: {
+      event: "",
+    },
+  };
